@@ -23,16 +23,16 @@ Responsibilities:
 Role: Developer
 
 Responsibilities:
-* Develop database schema
 * Implementation of database server
 * Develop user interface code
+* Develop database schema
 ---
 ### Alex Omorodion
 Role: Developer
 
 Responsibilities: 
-* Develop user interface code
 * Develop database code
+* Develop user interface code
 ---
 ### Alec Ivy
 Role: Quality Assurance
