@@ -1,4 +1,3 @@
-# Connect++ Wiki
 Developed by 3ASJW6 for the Software Engineering Capstone at University of Missouri -- Kansas City in the Fall Semester of 2021
 
 ## Overview
