@@ -26,4 +26,4 @@ The primary focus of this group project is to give users a seamless experience w
 * Allow user's to message other users through a message board
 
 ## Project Tasks
-[Project Tasks](https://docs.google.com/spreadsheets/d/1rk1D6glzpyutGslDa5x_9msDrRLtPADTG6zyg1uvzUY/edit?usp=sharing)
+- [Project Tasks](https://docs.google.com/spreadsheets/d/1rk1D6glzpyutGslDa5x_9msDrRLtPADTG6zyg1uvzUY/edit?usp=sharing)
