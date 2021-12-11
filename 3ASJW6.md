@@ -1,6 +1,3 @@
-3ASJW6 is a team comprised of six members from the Software Engineering Capstone at University of Missouri -- Kansas City
-
-# Team Members
 ## [Ben Garver](https://github.com/orgs/3ACWJ6/people/BLGFQY)
 Role: Project Manager & Developer
 
