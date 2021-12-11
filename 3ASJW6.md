@@ -1,4 +1,4 @@
-## [Ben Garver](https://github.com/orgs/3ACWJ6/people/BLGFQY)
+## [Ben Garver](https://github.com/BLGFQY)
 #### `Project Manager & Developer`
 
 Responsibilities: 
@@ -7,7 +7,7 @@ Responsibilities:
 * Support team members through progress updates and documentation
 * Develop back end code
 
-## [Alex Arbuckle](https://github.com/orgs/3ACWJ6/people/ala2q6)
+## [Alex Arbuckle](https://github.com/ala2q6)
 #### `Technical Lead`
 
 Responsibilities:
@@ -16,7 +16,7 @@ Responsibilities:
 * Develop user interface code
 * Develop back end code 
 
-## [Saum Yazdani](https://github.com/orgs/3ACWJ6/people/SaumYazdani)
+## [Saum Yazdani](https://github.com/SaumYazdani)
 #### `Developer`
 
 Responsibilities:
@@ -24,21 +24,21 @@ Responsibilities:
 * Develop user interface code
 * Develop database schema
 
-## [Alex Omorodion](https://github.com/orgs/3ACWJ6/people/alexanderomorodion)
+## [Alex Omorodion](https://github.com/alexanderomorodion)
 #### `Developer`
 
 Responsibilities: 
 * Develop database code
 * Develop user interface code
 
-## [Alec Ivy](https://github.com/orgs/3ACWJ6/people/awiy87)
+## [Alec Ivy](https://github.com/awiy87)
 #### `Quality Assurance`
 
 Responsibilities: 
 * Develop test code
 * Develop back end code
 
-## [Will Scheer](https://github.com/orgs/3ACWJ6/people/willscheer1)
+## [Will Scheer](https://github.com/willscheer1)
 #### `Developer`
 
 Responsibilities: 
