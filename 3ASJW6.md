@@ -1,7 +1,7 @@
 3ASJW6 is a team comprised of six members from the Software Engineering Capstone at University of Missouri -- Kansas City
 
 ## Team Members
-### Ben Garver
+### [Ben Garver](https://github.com/orgs/3ACWJ6/people/BLGFQY)
 Role: Project Manager / Developer
 
 Responsibilities: 
@@ -10,7 +10,7 @@ Responsibilities:
 * Support team members through progress updates and documentation
 * Develop back end code
 ---
-### Alex Arbuckle
+### [Alex Arbuckle](https://github.com/orgs/3ACWJ6/people/ala2q6)
 Role: Technical Lead
 
 Responsibilities:
@@ -19,7 +19,7 @@ Responsibilities:
 * Develop user interface code
 * Develop back end code 
 ---
-### Saum Yazdani
+### [Saum Yazdani](https://github.com/orgs/3ACWJ6/people/SaumYazdani)
 Role: Developer
 
 Responsibilities:
@@ -27,21 +27,21 @@ Responsibilities:
 * Develop user interface code
 * Develop database schema
 ---
-### Alex Omorodion
+### [Alex Omorodion](https://github.com/orgs/3ACWJ6/people/alexanderomorodion)
 Role: Developer
 
 Responsibilities: 
 * Develop database code
 * Develop user interface code
 ---
-### Alec Ivy
+### [Alec Ivy](https://github.com/orgs/3ACWJ6/people/awiy87)
 Role: Quality Assurance
 
 Responsibilities: 
 * Develop test code
 * Develop back end code
 ---
-### Will Scheer
+### [Will Scheer](https://github.com/orgs/3ACWJ6/people/willscheer1)
 Role: Developer
 
 Responsibilities: 
