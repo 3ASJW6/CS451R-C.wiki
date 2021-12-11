@@ -2,7 +2,7 @@
 
 # Team Members
 ## [Ben Garver](https://github.com/orgs/3ACWJ6/people/BLGFQY)
-Role: Project Manager / Developer
+Role: Project Manager & Developer
 
 Responsibilities: 
 * Define project description and requirements
