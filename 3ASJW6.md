@@ -1,5 +1,5 @@
 ## [Ben Garver](https://github.com/orgs/3ACWJ6/people/BLGFQY)
-### `Project Manager & Developer`
+#### `Project Manager & Developer`
 
 Responsibilities: 
 * Define project description and requirements
@@ -8,7 +8,7 @@ Responsibilities:
 * Develop back end code
 
 ## [Alex Arbuckle](https://github.com/orgs/3ACWJ6/people/ala2q6)
-### `Technical Lead`
+#### `Technical Lead`
 
 Responsibilities:
 * Define project description and requirements
@@ -17,7 +17,7 @@ Responsibilities:
 * Develop back end code 
 
 ## [Saum Yazdani](https://github.com/orgs/3ACWJ6/people/SaumYazdani)
-### `Developer`
+#### `Developer`
 
 Responsibilities:
 * Implementation of database server
@@ -25,20 +25,20 @@ Responsibilities:
 * Develop database schema
 
 ## [Alex Omorodion](https://github.com/orgs/3ACWJ6/people/alexanderomorodion)
-### `Developer`
+#### `Developer`
 
 Responsibilities: 
 * Develop database code
 * Develop user interface code
 
 ## [Alec Ivy](https://github.com/orgs/3ACWJ6/people/awiy87)
-### `Quality Assurance`
+#### `Quality Assurance`
 
 Responsibilities: 
 * Develop test code
 * Develop back end code
 
 ## [Will Scheer](https://github.com/orgs/3ACWJ6/people/willscheer1)
-### `Developer`
+#### `Developer`
 
 Responsibilities: 
